@@ -1,4 +1,177 @@
 {
-  "updated": "2026-12-08T22:03:13+00:00",
-  "groups": []
+  "updated": "2026-12-08T22:08:17+00:00",
+  "groups": [
+    {
+      "name": "GSRP | Ownership",
+      "ranks": [
+        {
+          "name": "GSRP│Owner",
+          "color": "#9e0e3a",
+          "members": [
+            {
+              "name": "wcs_silent",
+              "avatar": "https://cdn.discordapp.com/avatars/1529593863319195723/7892bd19b1cbd43d0ae918dead908168.png?size=128"
+            }
+          ]
+        },
+        {
+          "name": "GSRP | Co Owner",
+          "color": "#9e0e3a",
+          "members": [
+            {
+              "name": "BraydenL818",
+              "avatar": "https://cdn.discordapp.com/avatars/855071624596553739/e3e1d39fba95deaf154ac7460f125ace.png?size=128"
+            }
+          ]
+        },
+        {
+          "name": "GSRP | Assistant Co Owner",
+          "color": "#9e0e3a",
+          "members": [
+            {
+              "name": "Paxton",
+              "avatar": "https://cdn.discordapp.com/avatars/1249035671583195226/3d0b28d181583edc890c94fa8abe4b65.png?size=128"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSRP | Directive Team",
+      "ranks": [
+        {
+          "name": "GSRP | Executive Director",
+          "color": "#d8ce1b",
+          "members": [
+            {
+              "name": "Bonniet0pG",
+              "avatar": "https://cdn.discordapp.com/avatars/1454039150775767090/f6cbc5a47f872a536d8dd9d71201fc4e.png?size=128"
+            },
+            {
+              "name": "justvibey2",
+              "avatar": "https://cdn.discordapp.com/avatars/1428882800068661389/6ec2d2ff66888cbd6dfa8d163eb83fe2.png?size=128"
+            }
+          ]
+        },
+        {
+          "name": "GSRP | Director",
+          "color": "#d8ce1b",
+          "members": [
+            {
+              "name": "IxMaxiIIx",
+              "avatar": "https://cdn.discordapp.com/avatars/1214703630263783484/6837dfd9a6f592196ca75413e7cd04cb.png?size=128"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSRP | Management Team",
+      "ranks": [
+        {
+          "name": "GSRP |  Senior Management",
+          "color": "#4cadd0",
+          "members": [
+            {
+              "name": "theking_georges",
+              "avatar": "https://cdn.discordapp.com/avatars/975131806640775179/dd604f9aa45e9df1c069f7e72d7ee929.png?size=128"
+            }
+          ]
+        },
+        {
+          "name": "GSRP | Management",
+          "color": "#4cadd0",
+          "members": [
+            {
+              "name": "Weezy_017",
+              "avatar": "https://cdn.discordapp.com/avatars/932691452222394409/8ddb09f11fb7e7e5e222dd1d020d1a30.png?size=128"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSRP | Internal Affairs Team",
+      "ranks": [
+        {
+          "name": "GSRP | Internal Affairs",
+          "color": "#369876",
+          "members": [
+            {
+              "name": "ruthruth2233",
+              "avatar": "https://cdn.discordapp.com/avatars/1515846416143224984/e95ba16262feb146f545afb9515fad2f.png?size=128"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSRP | Administrative Team",
+      "ranks": [
+        {
+          "name": "GSRP | Senior Administrator",
+          "color": "#660e0e",
+          "members": [
+            {
+              "name": "Senior Admin | Loxi (Gr3ggory8)",
+              "avatar": "https://cdn.discordapp.com/avatars/1503210209806389349/8505b3d0b2305d49870b86f839b00650.png?size=128"
+            },
+            {
+              "name": "Xoslac2000",
+              "avatar": "https://cdn.discordapp.com/avatars/1573870456690315437/4d80b43e1f9b65ca0f386ddbe3ddf101.png?size=128"
+            }
+          ]
+        },
+        {
+          "name": "GSRP│Administrator",
+          "color": "#660e0e",
+          "members": [
+            {
+              "name": "FC-01 | progx134",
+              "avatar": "https://cdn.discordapp.com/avatars/1068862014396567562/e1f77d6863a5437ffb3f6528b544664a.png?size=128"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "GSRP | Moderation Team",
+      "ranks": [
+        {
+          "name": "GSRP | Head Moderator",
+          "color": "#904206",
+          "members": [
+            {
+              "name": "Jorgegotrizzz",
+              "avatar": "https://cdn.discordapp.com/avatars/1450996246834708530/f917673c3a7db6ab2060f94aef5b6707.png?size=128"
+            }
+          ]
+        },
+        {
+          "name": "GSRP | Moderator",
+          "color": "#904206",
+          "members": [
+            {
+              "name": "hello_milo17",
+              "avatar": "https://cdn.discordapp.com/avatars/1450312219534561300/49f5bc2df2b176bf4cb9fc62f417a954.png?size=128"
+            }
+          ]
+        },
+        {
+          "name": "GSRP | Junior Moderator",
+          "color": "#904206",
+          "members": [
+            {
+              "name": "24kbarry_3",
+              "avatar": "https://cdn.discordapp.com/avatars/1143641892937023519/68c00802de811af2199361d362d851ab.png?size=128"
+            },
+            {
+              "name": "JheneAlk",
+              "avatar": "https://cdn.discordapp.com/avatars/1521194321582493907/1173e2c5cccf32b1365685d45fb5bad1.png?size=128"
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
