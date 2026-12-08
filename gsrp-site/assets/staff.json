@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T21:45:07+00:00",
+  "updated": "2026-12-08T22:02:36+00:00",
   "groups": [
     {
       "name": "GSRP | Ownership",
@@ -68,6 +68,16 @@
     {
       "name": "GSRP | Management Team",
       "ranks": [
+        {
+          "name": "GSRP |  Senior Management",
+          "color": "#4cadd0",
+          "members": [
+            {
+              "name": "theking_georges",
+              "avatar": "https://cdn.discordapp.com/avatars/975131806640775179/dd604f9aa45e9df1c069f7e72d7ee929.png?size=128"
+            }
+          ]
+        },
         {
           "name": "GSRP | Management",
           "color": "#4cadd0",
